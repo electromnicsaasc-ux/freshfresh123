@@ -1,0 +1,6 @@
+{
+  "name": "FreshScan AI",
+  "description": "Scan and analyze fruits, vegetables, dairy, eggs, fish, meat, and groceries to estimate freshness, retrieve storage guidance, predict shelf life, and get recipes to reduce food waste.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
